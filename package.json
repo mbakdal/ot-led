@@ -1,0 +1,21 @@
+{
+  "name": "twinkly-streamer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@twinklyjs/twinkly": "^0.0.6",
+    "@types/node": "^24.10.1",
+    "dmxnet": "^0.9.0",
+    "dotenv": "^17.2.3",
+    "e131": "^1.1.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
